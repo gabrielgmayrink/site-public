@@ -11,6 +11,7 @@ export default function App() {
   return (
     <div className="site-shell">
       <Header />
+
       <main>
         <Hero />
         <About />
@@ -18,6 +19,7 @@ export default function App() {
         <Authority />
         <Contact />
       </main>
+
       <Footer />
       <WhatsAppFloat />
     </div>

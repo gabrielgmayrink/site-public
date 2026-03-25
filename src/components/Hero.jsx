@@ -1,5 +1,11 @@
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, ShieldCheck, Landmark, BarChart3 } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  ShieldCheck,
+  Landmark,
+  BarChart3,
+} from "lucide-react";
 
 const diferenciais = [
   "Experiência aplicada à gestão pública",
@@ -57,8 +63,8 @@ export default function Hero() {
 
           <p className="hero-description">
             A Public oferece assessoria especializada para instituições que buscam
-            organização, redução de custos, mais segurança nos processos e decisões
-            mais assertivas.
+            organização, redução de custos, mais segurança nos processos e
+            decisões mais assertivas.
           </p>
 
           <div className="hero-actions">
